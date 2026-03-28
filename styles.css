@@ -1,0 +1,557 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a2f1a 50%, #0d1f0d 100%);
+    min-height: 100vh;
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding: 60px 20px 40px;
+    background: linear-gradient(180deg, rgba(0, 50, 0, 0.3) 0%, transparent 100%);
+}
+
+header h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #4ade80;
+    text-shadow: 0 0 30px rgba(74, 222, 128, 0.3);
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #86efac;
+    opacity: 0.8;
+}
+
+.flags-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.flag-card {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background: linear-gradient(145deg, rgba(20, 40, 20, 0.8) 0%, rgba(10, 25, 10, 0.9) 100%);
+    border: 1px solid rgba(74, 222, 128, 0.2);
+    border-radius: 20px;
+    padding: 30px;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.flag-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(74, 222, 128, 0.5);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4), 0 0 30px rgba(74, 222, 128, 0.1);
+}
+
+.flag-card:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.flag-image {
+    flex-shrink: 0;
+}
+
+.flag {
+    width: 240px;
+    height: 160px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease;
+}
+
+.flag-card:hover .flag {
+    transform: scale(1.05);
+}
+
+.flag-info {
+    flex: 1;
+}
+
+.country-name {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    display: inline-block;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    position: relative;
+}
+
+.country-name a {
+    color: #4ade80;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.country-name::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #4ade80, #22c55e);
+    transition: width 0.3s ease;
+    border-radius: 2px;
+}
+
+.country-name:hover {
+    transform: scale(1.15);
+    text-shadow: 0 0 20px rgba(74, 222, 128, 0.5);
+}
+
+.country-name:hover a {
+    color: #86efac;
+}
+
+.country-name:hover::after {
+    width: 100%;
+}
+
+.description {
+    font-size: 1.05rem;
+    color: #a3a3a3;
+    line-height: 1.8;
+}
+
+/* Georgia Flag */
+.georgia-flag {
+    background: #fff;
+    position: relative;
+}
+
+.georgia-cross-h {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 32px;
+    background: #da291c;
+    transform: translateY(-50%);
+}
+
+.georgia-cross-v {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 32px;
+    background: #da291c;
+    transform: translateX(-50%);
+}
+
+.georgia-small-cross {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+}
+
+.georgia-small-cross::before,
+.georgia-small-cross::after {
+    content: '';
+    position: absolute;
+    background: #da291c;
+}
+
+.georgia-small-cross::before {
+    width: 100%;
+    height: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.georgia-small-cross::after {
+    height: 100%;
+    width: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.gc-1 { top: 20px; left: 20px; }
+.gc-2 { top: 20px; right: 20px; }
+.gc-3 { bottom: 20px; left: 20px; }
+.gc-4 { bottom: 20px; right: 20px; }
+
+/* Armenia Flag */
+.armenia-flag {
+    display: flex;
+    flex-direction: column;
+}
+
+.armenia-stripe {
+    flex: 1;
+}
+
+.armenia-stripe.red { background: #d90012; }
+.armenia-stripe.blue { background: #0033a0; }
+.armenia-stripe.orange { background: #f2a800; }
+
+/* Azerbaijan Flag */
+.azerbaijan-flag {
+    display: flex;
+    flex-direction: column;
+}
+
+.azerbaijan-stripe {
+    flex: 1;
+    position: relative;
+}
+
+.azerbaijan-stripe.az-blue { background: #0098c3; }
+.azerbaijan-stripe.az-red { 
+    background: #e00034;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+.azerbaijan-stripe.az-green { background: #00af66; }
+
+.crescent {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #fff;
+    position: relative;
+    margin-left: -10px;
+}
+
+.crescent::after {
+    content: '';
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #e00034;
+    top: 3px;
+    left: 8px;
+}
+
+.star {
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 20px solid #fff;
+    position: relative;
+    margin-left: 5px;
+}
+
+.star::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 20px solid #fff;
+    top: 6px;
+    left: -10px;
+}
+
+/* Russia Flag */
+.russia-flag {
+    display: flex;
+    flex-direction: column;
+}
+
+.russia-stripe {
+    flex: 1;
+}
+
+.russia-stripe.white { background: #fff; }
+.russia-stripe.ru-blue { background: #0039a6; }
+.russia-stripe.ru-red { background: #d52b1e; }
+
+/* Abkhazia Flag */
+.abkhazia-flag {
+    position: relative;
+    background: repeating-linear-gradient(
+        180deg,
+        #00993d 0px,
+        #00993d 22.86px,
+        #fff 22.86px,
+        #fff 45.72px
+    );
+}
+
+.abkhazia-canton {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100px;
+    height: 68.6px;
+    background: #c8102e;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.abkhazia-hand {
+    width: 30px;
+    height: 25px;
+    background: #fff;
+    border-radius: 5px 5px 0 0;
+    position: relative;
+    margin-bottom: 5px;
+}
+
+.abkhazia-hand::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 10px;
+    background: #fff;
+}
+
+.abkhazia-stars {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2px;
+    width: 70px;
+}
+
+.abkhazia-stars span {
+    color: #fff;
+    font-size: 10px;
+}
+
+/* South Ossetia Flag */
+.south-ossetia-flag {
+    display: flex;
+    flex-direction: column;
+}
+
+.so-stripe {
+    flex: 1;
+}
+
+.so-stripe.so-white { background: #fff; }
+.so-stripe.so-red { background: #e4002b; }
+.so-stripe.so-yellow { background: #ffd100; }
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 1px solid rgba(74, 222, 128, 0.2);
+    margin-top: 40px;
+}
+
+footer p {
+    color: #4ade80;
+    opacity: 0.6;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .flag-card,
+    .flag-card:nth-child(even) {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .flag {
+        width: 200px;
+        height: 133px;
+    }
+
+    .country-name {
+        font-size: 1.5rem;
+    }
+
+    .description {
+        font-size: 1rem;
+    }
+}
+
+/* Side Panel */
+.panel-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s ease;
+    z-index: 998;
+}
+
+.panel-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.capital-panel {
+    position: fixed;
+    top: 0;
+    right: -450px;
+    width: 420px;
+    height: 100%;
+    background: linear-gradient(180deg, #0d1f0d 0%, #1a2f1a 50%, #0a1a0a 100%);
+    border-left: 2px solid rgba(74, 222, 128, 0.3);
+    box-shadow: -10px 0 40px rgba(0, 0, 0, 0.5);
+    z-index: 999;
+    transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow-y: auto;
+}
+
+.capital-panel.active {
+    right: 0;
+}
+
+.panel-close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+    background: rgba(74, 222, 128, 0.1);
+    border: 1px solid rgba(74, 222, 128, 0.3);
+    border-radius: 50%;
+    color: #4ade80;
+    font-size: 24px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.panel-close:hover {
+    background: rgba(74, 222, 128, 0.2);
+    transform: rotate(90deg);
+}
+
+.panel-content {
+    padding: 30px;
+    padding-top: 80px;
+}
+
+.panel-title {
+    font-size: 1.8rem;
+    color: #4ade80;
+    margin-bottom: 25px;
+    text-align: center;
+    text-shadow: 0 0 20px rgba(74, 222, 128, 0.3);
+}
+
+.capital-image {
+    width: 100%;
+    height: 220px;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+.capital-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.capital-image:hover img {
+    transform: scale(1.05);
+}
+
+.capital-info h4 {
+    font-size: 1.2rem;
+    color: #86efac;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.capital-info h4::before {
+    content: '📍';
+}
+
+.capital-info p {
+    color: #a3a3a3;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.landmarks {
+    margin-top: 20px;
+}
+
+.landmarks h5 {
+    font-size: 1rem;
+    color: #4ade80;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(74, 222, 128, 0.2);
+}
+
+.landmarks ul {
+    list-style: none;
+}
+
+.landmarks li {
+    color: #a3a3a3;
+    padding: 8px 0;
+    padding-left: 25px;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.landmarks li::before {
+    content: '◆';
+    position: absolute;
+    left: 0;
+    color: #22c55e;
+    font-size: 10px;
+}
+
+.landmarks li:hover {
+    color: #e0e0e0;
+}
+
+/* Flag clickable cursor */
+.flag-image {
+    cursor: pointer;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Selection color */
+::selection {
+    background: rgba(74, 222, 128, 0.3);
+    color: #fff;
+}

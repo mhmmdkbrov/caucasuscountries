@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flags of the Caucasus</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Information about Caucasus</h1>
+        <p class="subtitle">Discover the national symbols of the Caucasus region</p>
+    </header>
+
+    <main class="flags-container">
+        <!-- Azerbaijan -->
+        <article class="flag-card">
+            <div class="flag-image" data-country="azerbaijan">
+                <div class="flag azerbaijan-flag">
+                    <div class="azerbaijan-stripe az-blue"></div>
+                    <div class="azerbaijan-stripe az-red">
+                        <div class="crescent"></div>
+                        <div class="star"></div>
+                    </div>
+                    <div class="azerbaijan-stripe az-green"></div>
+                </div>
+            </div>
+            <div class="flag-info">
+                <h2 class="country-name"><a href="https://en.wikipedia.org/wiki/Azerbaijan" target="_blank" rel="noopener noreferrer">Azerbaijan</a></h2>
+                <p class="description">Azerbaijan's flag features blue, red, and green horizontal stripes with a white crescent and eight-pointed star. Blue represents Turkic heritage, red stands for progress, and green symbolizes Islam. The eight points of the star represent the Turkic peoples.</p>
+            </div>
+        </article>
+
+        <!-- Georgia -->
+        <article class="flag-card">
+            <div class="flag-image" data-country="georgia">
+                <div class="flag georgia-flag">
+                    <div class="georgia-cross-h"></div>
+                    <div class="georgia-cross-v"></div>
+                    <div class="georgia-small-cross gc-1"></div>
+                    <div class="georgia-small-cross gc-2"></div>
+                    <div class="georgia-small-cross gc-3"></div>
+                    <div class="georgia-small-cross gc-4"></div>
+                </div>
+            </div>
+            <div class="flag-info">
+                <h2 class="country-name"><a href="https://en.wikipedia.org/wiki/Georgia_(country)" target="_blank" rel="noopener noreferrer">Georgia</a></h2>
+                <p class="description">The Georgian flag, known as the "Five Cross Flag," features a white background with a large red cross and four smaller red crosses in each quadrant. Adopted in 2004, it symbolizes the country's Christian heritage and dates back to medieval times.</p>
+            </div>
+        </article>
+
+        <!-- Armenia -->
+        <article class="flag-card">
+            <div class="flag-image" data-country="armenia">
+                <div class="flag armenia-flag">
+                    <div class="armenia-stripe red"></div>
+                    <div class="armenia-stripe blue"></div>
+                    <div class="armenia-stripe orange"></div>
+                </div>
+            </div>
+            <div class="flag-info">
+                <h2 class="country-name"><a href="https://en.wikipedia.org/wiki/Armenia" target="_blank" rel="noopener noreferrer">Armenia</a></h2>
+                <p class="description">The Armenian tricolor consists of three horizontal bands: red representing the Armenian Highland and the blood shed for independence, blue symbolizing the sky, and orange representing the fertile lands and hardworking people. Adopted in 1990.</p>
+            </div>
+        </article>
+
+        <!-- Russia (North Caucasus) -->
+        <article class="flag-card">
+            <div class="flag-image" data-country="russia">
+                <div class="flag russia-flag">
+                    <div class="russia-stripe white"></div>
+                    <div class="russia-stripe ru-blue"></div>
+                    <div class="russia-stripe ru-red"></div>
+                </div>
+            </div>
+            <div class="flag-info">
+                <h2 class="country-name"><a href="https://en.wikipedia.org/wiki/North_Caucasus" target="_blank" rel="noopener noreferrer">Russia</a></h2>
+                <p class="description">Russia's North Caucasus region includes republics like Chechnya, Dagestan, and Ingushetia. The Russian tricolor of white, blue, and red was adopted in 1991. White represents nobility, blue stands for faithfulness, and red symbolizes courage and love.</p>
+            </div>
+        </article>
+
+        <!-- Abkhazia -->
+        <article class="flag-card">
+            <div class="flag-image" data-country="abkhazia">
+                <div class="flag abkhazia-flag">
+                    <div class="abkhazia-stripes"></div>
+                    <div class="abkhazia-canton">
+                        <div class="abkhazia-hand"></div>
+                        <div class="abkhazia-stars">
+                            <span>★</span><span>★</span><span>★</span><span>★</span>
+                            <span>★</span><span>★</span><span>★</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="flag-info">
+                <h2 class="country-name"><a href="https://en.wikipedia.org/wiki/Abkhazia" target="_blank" rel="noopener noreferrer">Abkhazia</a></h2>
+                <p class="description">The Abkhazian flag features seven green and white stripes representing the seven historic regions. The red canton contains a white hand symbolizing statehood and seven stars representing the main ethnic groups. Adopted in 1992.</p>
+            </div>
+        </article>
+
+        <!-- South Ossetia -->
+        <article class="flag-card">
+            <div class="flag-image" data-country="south-ossetia">
+                <div class="flag south-ossetia-flag">
+                    <div class="so-stripe so-white"></div>
+                    <div class="so-stripe so-red"></div>
+                    <div class="so-stripe so-yellow"></div>
+                </div>
+            </div>
+            <div class="flag-info">
+                <h2 class="country-name"><a href="https://en.wikipedia.org/wiki/South_Ossetia" target="_blank" rel="noopener noreferrer">South Ossetia</a></h2>
+                <p class="description">South Ossetia's flag consists of three horizontal stripes: white, red, and yellow. White represents moral purity, red symbolizes military valor, and yellow stands for prosperity and wealth. The flag was adopted in 1990.</p>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mahammad Akbarov</p>
+    </footer>
+
+    <!-- Side Panel -->
+    <div class="panel-overlay" id="panelOverlay"></div>
+    <aside class="capital-panel" id="capitalPanel">
+        <button class="panel-close" id="panelClose">&times;</button>
+        <div class="panel-content">
+            <h3 class="panel-title" id="panelTitle">Capital City</h3>
+            <div class="capital-image" id="capitalImage"></div>
+            <div class="capital-info" id="capitalInfo"></div>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
